@@ -68,9 +68,12 @@ Java developer focused on building scalable backend applications, REST APIs, and
 
 ### 📊 GitHub Statistics
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=mahesh-100&show_icons=true&theme=default" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahesh-100&layout=compact&theme=default" alt="Top Languages" />
+<p align="center">
+  <img height="180em"
+       src="https://github-readme-stats.vercel.app/api?username=mahesh-100&show_icons=true&hide_border=true&count_private=true" />
+
+  <img height="180em"
+       src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahesh-100&layout=compact&hide_border=true" />
 </p>
 
 ---
